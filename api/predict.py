@@ -6,7 +6,7 @@ import os
 
 # Load model globally to cache between invocations in serverless environment
 model = None
-model_path = os.path.join(os.path.dirname(__file__), '..', 'model.pkl')
+model_path = os.path.join(os.path.dirname(__file__), 'model.pkl')
 
 try:
     with open(model_path, 'rb') as f:

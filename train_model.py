@@ -34,11 +34,11 @@ def train_and_save_model():
     clf = RandomForestClassifier(n_estimators=100, random_state=42)
     clf.fit(X, y)
 
-    # 3. Save model as model.pkl
-    with open('model.pkl', 'wb') as f:
+    # 3. Save model as model.pkl in api/ directory
+    with open('api/model.pkl', 'wb') as f:
         pickle.dump(clf, f)
 
-    print("Model trained and saved as model.pkl")
+    print("Model trained and saved as api/model.pkl")
 
 if __name__ == "__main__":
     train_and_save_model()
